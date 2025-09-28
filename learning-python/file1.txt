@@ -1,0 +1,4 @@
+This is the first file.
+It contains multiple lines of text.
+The word we are searching for is 'Python'.
+Python is popular.

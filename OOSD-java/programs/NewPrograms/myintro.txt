@@ -1,0 +1,4 @@
+Hi, my name is Ayush.
+I am a 2nd-year ECE student at IIIT Kota.
+I am passionate about full-stack development and startups.
+I love building scalable and user-centric solutions.

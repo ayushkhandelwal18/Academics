@@ -1,0 +1,46 @@
+✅public class EmptyFile {
+    public static void main(String[] args) {
+        try {
+            File file = new File("newFile.txt"); // Step 1
+            if (file.createNewFile()) {          // Step 2
+                System.out.println("File created successfully!");
+            } else {
+                System.out.println("File already exists.");
+            }
+        } catch (IOException e) {
+            System.out.println("Error while creating the file.");
+            e.printStackTrace();
+        }
+    }
+}
+
+
+✅✅public class CreateEmptyFile {
+    public static void main(String[] args) {
+        try {
+            // FileWriter object banaya (file ka naam diya)
+            FileWriter fw = new FileWriter("emptyfile.txt");
+
+            // Kuch write nahi kiya — sirf file banayi
+            fw.close();
+
+            System.out.println("Empty file created successfully ✅");
+        } catch (IOException e) {
+            System.out.println("Error while creating the file ❌");
+            e.printStackTrace();
+        }
+    }
+}
+
+
+private class ayush{
+
+}
+
+class new{
+
+}
+
+public class test{
+    public static void main s wala part
+}
